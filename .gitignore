@@ -1,0 +1,24 @@
+# Dependencias
+node_modules/
+
+# Compilación TypeScript
+dist/
+*.js
+*.d.ts
+*.js.map
+
+# CDK
+cdk.out/
+.cdk.staging/
+
+# Variables de entorno
+.env
+.env.*
+
+# Sistema operativo
+.DS_Store
+
+# IDEs
+.idea/
+.vscode/
+*.swp
